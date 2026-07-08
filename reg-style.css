@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#454141,#000000);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:420px;
+    background:#fff;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.35);
+    overflow:hidden;
+}
+
+.form-container{
+    width:100%;
+    padding:45px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#512da8;
+    font-size:32px;
+}
+
+input{
+    width:100%;
+    padding:14px 16px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    background:#eeeeee;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    background:#ffffff;
+    border:2px solid #512da8;
+}
+
+button{
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#512da8;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#6844c5;
+    transform:translateY(-2px);
+}
+
+button:active{
+    transform:scale(.98);
+}
+
+a{
+    text-decoration:none;
+    color:#512da8;
+    text-align:center;
+    margin-top:18px;
+    font-size:14px;
+    font-weight:500;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+.social-icons{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+}
+
+.social-icons .icon{
+    width:45px;
+    height:45px;
+    border:1px solid #ccc;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#333;
+    font-size:20px;
+    transition:.3s;
+}
+
+.social-icons .icon:hover{
+    background:#512da8;
+    color:#fff;
+    border-color:#512da8;
+}
+
+@media(max-width:500px){
+
+    .container{
+        width:90%;
+        margin:20px;
+    }
+
+    .form-container{
+        padding:30px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+}

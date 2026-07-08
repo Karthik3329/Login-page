@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | RK-Restaurant</title>
+</head>
+<link rel="stylesheet" href="reg-style.css">
+<body>
+
+<div class="container">
+    <div class="form-container">
+
+        <form>
+
+            <h1>User Registration</h1>
+
+            <input type="text" id="user-name" placeholder="Name" required>
+
+            <input type="email" id="user-email" placeholder="Email" required>
+
+            <input type="password" id="user-password" placeholder="Password" required>
+
+            <button type="button" onclick="userLogin()">
+                Sign Up
+            </button>
+
+            <a href="Start.html">Already have an account? Login</a>
+
+        </form>
+
+    </div>
+</div>
+
+<script>
+function userLogin() {
+
+    let userName = document.getElementById("user-name").value.trim();
+    let userEmail = document.getElementById("user-email").value.trim();
+    let userPassword = document.getElementById("user-password").value.trim();
+
+    if(userName === "" || userEmail === "" || userPassword === ""){
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    alert("Registration Successful!");
+    window.location.href = "Start.html";
+}
+</script>
+
+</body>
+</html>

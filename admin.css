@@ -1,0 +1,35 @@
+body{
+    background : linear-gradient(100deg, rgb(69, 65, 65), black);
+    display: flex;
+    line-height: 1.6;
+    align-items: center;    
+    justify-content: center;
+    color: ghostwhite;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+
+}
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background-color: black;
+    padding-top: 20px;
+    line-height: 1.6;
+}
+
+.sidebar ul a{
+    display: block;
+    color: ghostwhite;
+    padding: 10px 0px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.sidebar ul a:hover{
+    color: gold;
+}
